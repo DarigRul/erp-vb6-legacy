@@ -19,3 +19,26 @@ Release/
 # Configuración sensible
 *.ini
 *.config
+# ===== VB6 binarios y basura =====
+*.OBJ
+*.EXE
+*.DLL
+*.OCX
+*.TLB
+*.PDB
+
+# Temporales / logs
+*.LOG
+*.TMP
+*.BAK
+*.~*
+
+# Carpetas generadas
+bin/
+obj/
+Debug/
+Release/
+
+# Configuración sensible
+*.ini
+*.config
