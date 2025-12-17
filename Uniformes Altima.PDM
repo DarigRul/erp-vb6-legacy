@@ -1,0 +1,1887 @@
+[Root]
+Most Recent Package=Instalación de Uniformes Altima S.A. de C.V
+Most Recent Deploy=Uniformes Altima
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Instalando Uniformes Altima S.A. de C.V]
+Icon1="Uniformes Altima.exe"
+Title1=Instalando Uniformes Altima S.A. de C.V
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Instalación del Sistema Uniformes Altima|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Setup Altima
+
+[Package|Instalación del Sistema Uniformes Altima|Configure DAO ISAMs]
+Applicable=Yes
+Jet 2.x=Yes
+
+[Package|Instalación del Sistema Uniformes Altima|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Instalación del Sistema Uniformes Altima|Files Found]
+
+[Package|Instalación del Sistema Uniformes Altima|Files Released]
+
+[Package|Instalación del Sistema Uniformes Altima|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=
+C:\WINDOWS\system32\MSSTDFMT.DLL=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+
+[Package|Instalación del Sistema Uniformes Altima|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\mscomctl.ocx=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\MSFLXGRD.OCX=
+C:\WINDOWS\system32\comdlg32.ocx=
+
+[Package|Instalación del Sistema Uniformes Altima|Files Added]
+
+[Package|Instalación del Sistema Uniformes Altima|Files Removed]
+
+[Package|Instalación del Sistema Uniformes Altima|Files In Project]
+C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\msjter35.dll=Yes
+C:\WINDOWS\system32\msjint35.dll=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\msrd2x35.dll=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINDOWS\system32\SmartMenuXP.dll=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\mscomctl.ocx=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Instalación del Sistema Uniformes Altima|Configure Registry Files]
+Applicable=No
+
+[Package|Instalación del Sistema Uniformes Altima|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalación del Sistema Uniformes Altima|Install Locations]
+C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINDOWS\system32\SmartMenuXP.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Instalación del Sistema Uniformes Altima|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Uniformes Altima.exe=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+
+[Package|Instalación del Sistema Uniformes Altima|Distribution]
+Type=single
+Size=
+Title=Sistema Uniformes Altima
+
+[Package|Instalación del Sistema Uniformes Altima|IconGroups]
+Group0=Sistema Uniformes Altima
+PrivateGroup0=Verdadero
+Parent0=$(Programs)
+
+[Package|Instalación del Sistema Uniformes Altima|Sistema Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Sistema Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalación del Sistema Uniformes Altima|Package]
+PackageFolder=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Setup Altima
+ProjectFolder=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima
+ServerSideCab=
+File1=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Setup Altima\setup.exe
+File2=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Setup Altima\Setup.Lst
+File3=C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Setup Altima\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Instalación Altima|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\1 Feb 2006
+
+[Package|Instalación Altima|Configure DAO ISAMs]
+Applicable=Yes
+Jet 2.x=Yes
+
+[Package|Instalación Altima|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Instalación Altima|Files Found]
+
+[Package|Instalación Altima|Files Released]
+
+[Package|Instalación Altima|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=
+C:\WINDOWS\system32\MSSTDFMT.DLL=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+
+[Package|Instalación Altima|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\mscomctl.ocx=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\MSFLXGRD.OCX=
+C:\WINDOWS\system32\comdlg32.ocx=
+
+[Package|Instalación Altima|Files Added]
+
+[Package|Instalación Altima|Files Removed]
+
+[Package|Instalación Altima|Files In Project]
+C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\msjter35.dll=Yes
+C:\WINDOWS\system32\msjint35.dll=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\msrd2x35.dll=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=Yes
+C:\WINDOWS\system32\SmartMenuXP.dll=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\mscomctl.ocx=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Instalación Altima|Configure Registry Files]
+Applicable=No
+
+[Package|Instalación Altima|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalación Altima|Install Locations]
+C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINDOWS\system32\SmartMenuXP.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Instalación Altima|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\Uniformes Altima.exe=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+
+[Package|Instalación Altima|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|Instalación Altima|IconGroups]
+Group0=Uniformes Altima
+PrivateGroup0=Verdadero
+Parent0=$(Programs)
+
+[Package|Instalación Altima|Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalación Altima|Package]
+PackageFolder=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\1 Feb 2006
+ProjectFolder=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto
+ServerSideCab=
+File1=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\1 Feb 2006\setup.exe
+File2=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\1 Feb 2006\Setup.Lst
+File3=C:\Documents and Settings\PABLO\Escritorio\Ultimas Actualizaciones 6 ENE 2005\1 FEB 2006 Proyecto\1 Feb 2006\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Deploy|Instalación Altima|Root]
+Package=Instalación Altima
+Handler=PDWizard.FolderDplySubWiz
+Folder=C:\Documents and Settings\All Users\Documentos\1 Feb 2006
+
+[Deploy|Uniformes Altima|Root]
+Package=Uniformes Altima
+Handler=PDWizard.FolderDplySubWiz
+Folder=\\Sistemas\Documentos c\SETUP DOMINIO
+
+
+[Package|UniformesAltima|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Proyecto Altima 2007 Dominio\Setup 28 Agosto 2007
+
+[Package|UniformesAltima|Configure DAO ISAMs]
+Applicable=Yes
+Jet 2.x=Yes
+
+[Package|UniformesAltima|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|UniformesAltima|Files Found]
+
+[Package|UniformesAltima|Files Released]
+
+[Package|UniformesAltima|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\MSDERUN.DLL=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+
+[Package|UniformesAltima|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\MSFLXGRD.OCX=
+C:\WINDOWS\system32\comdlg32.OCX=
+
+[Package|UniformesAltima|Files Added]
+C:\Archivos de programa\Uniformes Altima\REPORTES.mdb=
+
+[Package|UniformesAltima|Files Removed]
+
+[Package|UniformesAltima|Files In Project]
+C:\Proyecto Altima 2007 Dominio\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\msjter35.dll=Yes
+C:\WINDOWS\system32\msjint35.dll=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\msrd2x35.dll=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.OCX=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Archivos de programa\Uniformes Altima\REPORTES.mdb=Yes
+
+[Package|UniformesAltima|Configure Registry Files]
+Applicable=No
+
+[Package|UniformesAltima|Configure Remote Servers]
+Applicable=No
+
+[Package|UniformesAltima|Install Locations]
+C:\Proyecto Altima 2007 Dominio\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSDERUN.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=$(WinSysPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Archivos de programa\Uniformes Altima\REPORTES.mdb=$(AppPath)
+
+[Package|UniformesAltima|Configure Shared Files]
+Applicable=Yes
+C:\Proyecto Altima 2007 Dominio\Uniformes Altima.exe=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Archivos de programa\Uniformes Altima\REPORTES.mdb=Yes
+
+[Package|UniformesAltima|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|UniformesAltima|IconGroups]
+Group0=Uniformes Altima
+PrivateGroup0=Verdadero
+Parent0=$(Programs)
+
+[Package|UniformesAltima|Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|UniformesAltima|Package]
+PackageFolder=C:\Proyecto Altima 2007 Dominio\Setup 28 Agosto 2007
+ProjectFolder=C:\Proyecto Altima 2007 Dominio
+ServerSideCab=
+File1=C:\Proyecto Altima 2007 Dominio\Setup 28 Agosto 2007\setup.exe
+File2=C:\Proyecto Altima 2007 Dominio\Setup 28 Agosto 2007\Setup.Lst
+File3=C:\Proyecto Altima 2007 Dominio\Setup 28 Agosto 2007\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Uniformes Altima|Package]
+PackageFolder=C:\Setup Altima
+ProjectFolder=C:\Archivos de programa\Uniformes Altima\Proyecto Altima 2007 Dominio
+ServerSideCab=
+File1=C:\Setup Altima\setup.exe
+File2=C:\Setup Altima\Setup.Lst
+File3=C:\Setup Altima\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Uniformes Altima|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Setup Altima
+
+[Package|Uniformes Altima|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Excel=Yes
+Text=Yes
+Jet 2.x=Yes
+Paradox=Yes
+
+[Package|Uniformes Altima|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Uniformes Altima|Files Found]
+
+[Package|Uniformes Altima|Files Released]
+
+[Package|Uniformes Altima|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\MSDERUN.DLL=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+C:\WINDOWS\system32\setupapi.dll=
+
+[Package|Uniformes Altima|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\WINDOWS\system32\MSCOMCT2.OCX=
+C:\WINDOWS\system32\Msflxgrd.ocx=
+C:\WINDOWS\system32\comdlg32.ocx=
+C:\WINDOWS\system32\msstdfmt.dll=
+
+[Package|Uniformes Altima|Files Added]
+
+[Package|Uniformes Altima|Files Removed]
+
+[Package|Uniformes Altima|Files In Project]
+C:\Setup Altima\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\WINDOWS\system32\StrStorage.dll=Yes
+C:\WINDOWS\system32\setupapi.dll=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\MSJET35.DLL=Yes
+C:\WINDOWS\system32\MSJTER35.DLL=Yes
+C:\WINDOWS\system32\MSJINT35.DLL=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\MSRD2X35.DLL=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\STDFTES.DLL=Yes
+C:\WINDOWS\system32\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\Msflxgrd.ocx=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\MSCOMCT2.OCX=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\WINDOWS\system32\MSEXCL35.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\WINDOWS\system32\MSPDOX35.DLL=Yes
+C:\WINDOWS\system32\MSTEXT35.DLL=Yes
+C:\WINDOWS\system32\MSXBSE35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Uniformes Altima|Configure Registry Files]
+Applicable=No
+
+[Package|Uniformes Altima|Configure Remote Servers]
+Applicable=No
+
+[Package|Uniformes Altima|Install Locations]
+C:\Setup Altima\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\StrStorage.dll=$(AppPath)
+C:\WINDOWS\system32\setupapi.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\MSJET35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINDOWS\system32\STDFTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDERUN.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\Msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCT2.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSEXCL35.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSPDOX35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSTEXT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+
+[Package|Uniformes Altima|Configure Shared Files]
+Applicable=Yes
+C:\Setup Altima\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\StrStorage.dll=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+
+[Package|Uniformes Altima|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|Uniformes Altima|IconGroups]
+Group0=Uniformes Altima
+PrivateGroup0=Verdadero
+Parent0=$(Programs)
+
+[Package|Uniformes Altima|Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Altima|Package]
+PackageFolder=C:\Setup Altima
+ProjectFolder=C:\Proyecto Altima 2007 Dominio
+ServerSideCab=
+File1=C:\Setup Altima\setup.exe
+File2=C:\Setup Altima\Setup.Lst
+File3=C:\Setup Altima\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Altima|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Setup Altima
+
+[Package|Altima|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=Yes
+Excel=Yes
+Text=Yes
+Jet 2.x=Yes
+Paradox=Yes
+
+[Package|Altima|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Altima|Files Found]
+
+[Package|Altima|Files Released]
+
+[Package|Altima|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\WINDOWS\system32\actskin4.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\MSDERUN.DLL=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+C:\WINDOWS\system32\setupapi.dll=
+
+[Package|Altima|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\Msflxgrd.ocx=
+C:\WINDOWS\system32\tabctl32.ocx=
+C:\WINDOWS\system32\comdlg32.ocx=
+C:\WINDOWS\system32\msdatgrd.ocx=
+C:\WINDOWS\system32\msadodc.ocx=
+C:\WINDOWS\system32\msbind.dll=
+
+[Package|Altima|Files Added]
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=
+
+[Package|Altima|Files Removed]
+
+[Package|Altima|Files In Project]
+C:\Setup Altima\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\MSVBVM60.DLL=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\WINDOWS\system32\StrStorage.dll=Yes
+C:\WINDOWS\system32\setupapi.dll=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\MSJTER35.DLL=Yes
+C:\WINDOWS\system32\MSJINT35.DLL=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\MSRD2X35.DLL=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\msbind.dll=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\WINDOWS\system32\actskin4.ocx=Yes
+C:\WINDOWS\system32\msadodc.ocx=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\msdatgrd.ocx=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\tabctl32.ocx=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\Msflxgrd.ocx=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\WINDOWS\system32\MSEXCL35.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\WINDOWS\system32\MSPDOX35.DLL=Yes
+C:\WINDOWS\system32\MSTEXT35.DLL=Yes
+C:\WINDOWS\system32\MSXBSE35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=Yes
+
+[Package|Altima|Configure Registry Files]
+Applicable=No
+
+[Package|Altima|Configure Remote Servers]
+Applicable=No
+
+[Package|Altima|Install Locations]
+C:\Setup Altima\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\StrStorage.dll=$(AppPath)
+C:\WINDOWS\system32\setupapi.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msbind.dll=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSDERUN.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+C:\WINDOWS\system32\actskin4.ocx=$(WinSysPath)
+C:\WINDOWS\system32\msadodc.ocx=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msdatgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\tabctl32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\Msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSEXCL35.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSPDOX35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSTEXT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSXBSE35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=$(AppPath)
+
+[Package|Altima|Configure Shared Files]
+Applicable=Yes
+C:\Setup Altima\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\StrStorage.dll=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=Yes
+
+[Package|Altima|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|Altima|IconGroups]
+Group0=Uniformes Altima
+PrivateGroup0=Verdadero
+Parent0=$(Programs)
+
+[Package|Altima|Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Uniformes|U Altima]
+Icon1="Uniformes Altima.exe"
+Title1=U Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Uniformes|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Ismael\Desarrollo\Instalador Tradicional Sistema Altima
+
+[Package|Uniformes|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=No
+Excel=Yes
+Text=No
+Jet 2.x=Yes
+Paradox=No
+Exchange=No
+Lotus=No
+
+[Package|Uniformes|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Uniformes|Files Found]
+KOZ.skn=C:\Ismael\Desarrollo\Archivos adicionales instalador\KOZ.skn
+
+[Package|Uniformes|Files Released]
+
+[Package|Uniformes|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\WINDOWS\system32\actskin4.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\MSDERUN.DLL=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+C:\WINDOWS\system32\setupapi.dll=
+
+[Package|Uniformes|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\Msflxgrd.ocx=
+C:\WINDOWS\system32\tabctl32.ocx=
+C:\WINDOWS\system32\comdlg32.ocx=
+C:\WINDOWS\system32\msdatgrd.ocx=
+C:\WINDOWS\system32\msadodc.ocx=
+C:\WINDOWS\system32\msbind.dll=
+C:\WINDOWS\system32\msmask32.ocx=
+C:\WINDOWS\system32\MSDBRPTR.DLL=
+
+[Package|Uniformes|Files Added]
+c:\ismael\desarrollo\archivos adicionales instalador\koz.skn=
+c:\ismael\desarrollo\archivos adicionales instalador\reportes.mdb=
+
+[Package|Uniformes|Files Removed]
+
+[Package|Uniformes|Files In Project]
+C:\WINDOWS\system32\MSVBVM60.DLL=Yes
+C:\WINDOWS\system32\oleaut32.dll=Yes
+C:\WINDOWS\system32\olepro32.dll=Yes
+C:\WINDOWS\system32\asycfilt.dll=Yes
+C:\WINDOWS\system32\stdole2.tlb=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\WINDOWS\system32\setupapi.dll=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\MSJTER35.DLL=Yes
+C:\WINDOWS\system32\MSJINT35.DLL=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\MSRD2X35.DLL=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\msbind.dll=Yes
+C:\WINDOWS\system32\msstdfmt.dll=Yes
+C:\WINDOWS\system32\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\WINDOWS\system32\actskin4.ocx=Yes
+C:\WINDOWS\system32\msadodc.ocx=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\msdatgrd.ocx=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\comdlg32.ocx=Yes
+C:\WINDOWS\system32\CMDLGES.DLL=Yes
+C:\WINDOWS\system32\tabctl32.ocx=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\Msflxgrd.ocx=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\WINDOWS\system32\MSEXCL35.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\system32\msmask32.ocx=Yes
+C:\WINDOWS\system32\MSMSKES.DLL=Yes
+C:\Ismael\Desarrollo\Codigo Sistema Altima\Uniformes Altima.exe=Yes
+C:\Ismael\Desarrollo\Archivos adicionales instalador\KOZ.skn=Yes
+C:\Ismael\Desarrollo\Archivos adicionales instalador\REPORTES.mdb=Yes
+C:\Ismael\Desarrollo\Archivos adicionales instalador\StrStorage.dll=Yes
+
+[Package|Uniformes|Configure Registry Files]
+Applicable=No
+
+[Package|Uniformes|Configure Remote Servers]
+Applicable=No
+
+[Package|Uniformes|Install Locations]
+C:\Setup A\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\MSVBVM60.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\StrStorage.dll=$(AppPath)
+C:\WINDOWS\system32\setupapi.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJTER35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSJINT35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSRD2X35.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msbind.dll=$(WinSysPath)
+C:\WINDOWS\system32\msstdfmt.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSDERUN.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+C:\WINDOWS\system32\actskin4.ocx=$(WinSysPath)
+C:\WINDOWS\system32\msadodc.ocx=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\msdatgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\tabctl32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\Msflxgrd.ocx=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCOMCTL.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSEXCL35.dll=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=$(AppPath)
+C:\Setup Altima\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msmask32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSMSKES.DLL=$(WinSysPath)
+C:\KOZ.skn=$(AppPath)
+C:\Ismael\Desarrollo\Codigo Sistema Altima\Uniformes Altima.exe=$(AppPath)
+C:\Ismael\Desarrollo\Archivos adicionales instalador\KOZ.skn=$(AppPath)
+C:\Ismael\Desarrollo\Archivos adicionales instalador\REPORTES.mdb=$(AppPath)
+C:\Ismael\Desarrollo\Archivos adicionales instalador\StrStorage.dll=$(AppPath)
+
+[Package|Uniformes|Configure Shared Files]
+Applicable=Yes
+C:\Setup A\Uniformes Altima.exe=Yes
+C:\WINDOWS\system32\StrStorage.dll=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\Proyecto Altima 2007 Dominio\fondos\KOZ.skn=Yes
+C:\Setup Altima\Uniformes Altima.exe=Yes
+C:\KOZ.skn=Yes
+C:\Ismael\Desarrollo\Codigo Sistema Altima\Uniformes Altima.exe=No
+C:\Ismael\Desarrollo\Archivos adicionales instalador\KOZ.skn=No
+C:\Ismael\Desarrollo\Archivos adicionales instalador\REPORTES.mdb=No
+C:\Ismael\Desarrollo\Archivos adicionales instalador\StrStorage.dll=Yes
+
+[Package|Uniformes|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|Uniformes|IconGroups]
+Group0=Uniformes Altima
+PrivateGroup0=Falso
+Parent0=$(Programs)
+
+[Package|Uniformes|Uniformes Altima]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Uniformes|Package]
+PackageFolder=C:\Ismael\Desarrollo\Instalador Tradicional Sistema Altima
+ProjectFolder=C:\Ismael\Desarrollo\Codigo Sistema Altima
+ServerSideCab=
+File1=C:\Ismael\Desarrollo\Instalador Tradicional Sistema Altima\setup.exe
+File2=C:\Ismael\Desarrollo\Instalador Tradicional Sistema Altima\Setup.Lst
+File3=C:\Ismael\Desarrollo\Instalador Tradicional Sistema Altima\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|controles|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima
+
+[Package|controles|Configure DAO ISAMs]
+Applicable=Yes
+Xbase=No
+Excel=Yes
+Exchange=No
+Text=No
+Jet 2.x=No
+Lotus=No
+Paradox=No
+
+[Package|controles|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|controles|Files Found]
+
+[Package|controles|Files Released]
+dynapdf.dll=
+
+[Package|controles|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+D:\Generador TTXs\COMDLG32.OCX=
+C:\WINDOWS\system32\vbSendMail.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=
+C:\WINDOWS\system32\msxml6.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=
+C:\Archivos de programa\Archivos comunes\System\ado\msado27.tlb=
+D:\Desarrollo\Sistema Altima\Codigo\actskin4.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\odbccp32.dll=
+C:\WINDOWS\system32\setupapi.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatUtil.dll=
+Y:\Sistemas\Instalador Sistema Altima\librerias\dynapdf.dll=
+C:\WINDOWS\system32\actskin4.ocx=
+
+[Package|controles|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSCOMCTL.OCX=
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|controles|Files Added]
+c:\archivos de programa\chilkat software inc\chilkat xml activex\chilkatutil.dll=
+dynapdf.dll=
+
+[Package|controles|Files Removed]
+c:\windows\system32\adodces.dll=
+c:\windows\system32\atl71.dll=
+d:\generador ttxs\comdlg32.ocx=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\craxdrt.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crdb_ado.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crdb_dao.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crdb_odbc.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crdeploy.reg=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crqe.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crtowords_en.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crtslv.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\crystalreportviewers11\activexcontrols\crviewer.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crxf_pdf.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crxf_rtf.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crxf_wordw.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\crxf_xls.dll=
+c:\windows\system32\cslibu-2-0-0.dll=
+c:\windows\system32\cxlibw-2-6.dll=
+c:\archivos de programa\archivos comunes\microsoft shared\dao\dao350.dll=
+c:\windows\system32\datgdes.dll=
+c:\windows\system32\dbrpres.dll=
+c:\windows\system32\ebus-3-3-2-4.dll=
+c:\windows\system32\etc-1-0-12-3.dll=
+c:\archivos de programa\microsoft office\office11\excel.exe=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\exportmodeller.dll=
+c:\windows\system32\expsrv.dll=
+c:\windows\system32\flxgdes.dll=
+c:\windows\system32\fssl-1-2-1-1.dll=
+c:\windows\winsxs\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.0.2600.2180_x-ww_522f9f82\gdiplus.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\implode.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\keycode.dll=
+c:\windows\system32\libocahelperw-2-13.dll=
+c:\windows\system32\libocasecurityw-1-6.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\mdac_typ.exe=
+c:\windows\system32\mfc42.dll=
+c:\windows\system32\mfc71u.dll=
+c:\archivos de programa\microsoft office\office11\msacc.olb=
+c:\archivos de programa\archivos comunes\system\ado\msado27.tlb=
+c:\windows\system32\msadodc.ocx=
+c:\windows\system32\msbind.dll=
+c:\windows\system32\mscc2es.dll=
+c:\windows\system32\mscmces.dll=
+c:\windows\system32\mscomct2.ocx=
+c:\windows\system32\mscomctl.ocx=
+c:\windows\system32\msdatgrd.ocx=
+c:\windows\system32\msdbrptr.dll=
+c:\archivos de programa\archivos comunes\designer\msderun.dll=
+c:\windows\system32\msflxgrd.ocx=
+c:\windows\system32\msjet35.dll=
+c:\windows\system32\msjint35.dll=
+c:\windows\system32\msjter35.dll=
+c:\windows\system32\msmask32.ocx=
+c:\windows\system32\msmskes.dll=
+c:\windows\system32\msrd2x35.dll=
+c:\windows\system32\msrepl35.dll=
+c:\windows\system32\msstdfmt.dll=
+c:\windows\system32\msvcp71.dll=
+c:\windows\system32\msvcr71.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\msvcrt.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\msvcrt40.dll=
+c:\windows\system32\msxml6.dll=
+c:\windows\system32\odbccp32.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\parameterdesigner.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\prompt.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\querybuilder.dll=
+c:\windows\system32\msvbvm60.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\oleaut32.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\olepro32.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\asycfilt.dll=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\stdole2.tlb=
+c:\archivos de programa\microsoft visual studio\vb98\wizards\pdwizard\redist\comcat.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\sacommlayer.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\saxmlserialize.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\saxserialize.dll=
+c:\windows\system32\scrrnes.dll=
+c:\windows\system32\scrrun.dll=
+c:\windows\system32\tabctes.dll=
+c:\windows\system32\tabctl32.ocx=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u252000.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u25dts.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u25samp1.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2dapp.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2ddisk.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2dpost.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2fcr.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2fsepv.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2ftext.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2fxml.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2l2000.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2lcom.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2ldts.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2lexch.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\u2lfinra.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\ufmanager.dll=
+d:\desarrollo\sistema altima\codigo267\uniformes altima.exe=
+c:\windows\system32\usp10.dll=
+c:\windows\system32\vb5db.dll=
+c:\windows\system32\vb6es.dll=
+c:\windows\system32\vbajet32.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\xerces-c_2_1_0.dll=
+c:\windows\system32\setupapi.dll=
+c:\archivos de programa\archivos comunes\business objects\3.0\bin\sscsdk80.dll=
+c:\windows\system32\stdftes.dll=
+c:\windows\system32\msexcl35.dll=
+
+[Package|controles|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=No
+C:\WINDOWS\system32\VB6ES.DLL=No
+C:\WINDOWS\system32\setupapi.dll=No
+C:\WINDOWS\system32\odbccp32.dll=No
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=No
+C:\WINDOWS\system32\MSJET35.DLL=No
+C:\WINDOWS\system32\MSJTER35.DLL=No
+C:\WINDOWS\system32\MSJINT35.DLL=No
+C:\WINDOWS\system32\vbajet32.dll=No
+C:\WINDOWS\system32\expsrv.dll=No
+C:\WINDOWS\system32\MSRD2X35.DLL=No
+C:\WINDOWS\system32\MSREPL35.DLL=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=No
+C:\WINDOWS\system32\VB5DB.DLL=No
+C:\WINDOWS\system32\MSBIND.DLL=No
+C:\WINDOWS\system32\MSSTDFMT.DLL=No
+C:\WINDOWS\system32\STDFTES.DLL=No
+C:\Archivos de programa\Archivos comunes\designer\MSDERUN.DLL=No
+C:\WINDOWS\system32\MSDBRPTR.DLL=No
+C:\WINDOWS\system32\DBRPRES.DLL=No
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=No
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=No
+C:\Archivos de programa\Archivos comunes\System\ado\msado27.tlb=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxdrt.dll=No
+C:\WINDOWS\system32\cslibu-2-0-0.dll=No
+C:\WINDOWS\system32\msvcr71.dll=No
+C:\WINDOWS\system32\mfc71u.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtowords_en.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ufmanager.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2l2000.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lcom.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ldts.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lexch.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lfinra.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u252000.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25dts.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25samp1.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\Implode.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crqe.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_ado.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dao.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_odbc.dll=No
+C:\WINDOWS\system32\cxlibw-2-6.dll=No
+C:\WINDOWS\system32\libOCASecurityw-1-6.dll=No
+C:\WINDOWS\system32\ebus-3-3-2-4.dll=No
+C:\WINDOWS\system32\libOCAHelperw-2-13.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\querybuilder.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sscsdk80.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_rtf.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ExportModeller.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtslv.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_wordw.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_xls.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_pdf.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fcr.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fsepv.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ftext.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fxml.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ddisk.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dpost.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dapp.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\keycode.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdeploy.reg=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxserialize.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxmlserialize.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommlayer.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\prompt.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ParameterDesigner.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\xerces-c_2_1_0.dll=No
+C:\WINDOWS\system32\atl71.dll=No
+C:\WINDOWS\system32\etc-1-0-12-3.dll=No
+C:\WINDOWS\system32\msvcp71.dll=No
+C:\WINDOWS\system32\fssl-1-2-1-1.dll=No
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\crystalreportviewers11\ActiveXControls\crviewer.dll=No
+C:\WINDOWS\system32\usp10.dll=No
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=Yes
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=Yes
+C:\WINDOWS\system32\msxml6.dll=No
+C:\WINDOWS\system32\scrrun.dll=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=No
+C:\WINDOWS\system32\scrrnes.dll=No
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=Yes
+C:\WINDOWS\system32\vbSendMail.dll=Yes
+C:\WINDOWS\system32\tdbg7.ocx=Yes
+C:\WINDOWS\system32\tdbgpp7.dll=Yes
+C:\WINDOWS\system32\MSADODC.OCX=No
+C:\WINDOWS\system32\ADODCES.DLL=No
+C:\WINDOWS\system32\MSDATGRD.OCX=No
+C:\WINDOWS\system32\DATGDES.DLL=No
+D:\Generador TTXs\COMDLG32.OCX=No
+C:\WINDOWS\system32\TABCTL32.OCX=No
+C:\WINDOWS\system32\TABCTES.DLL=No
+C:\WINDOWS\system32\MSFLXGRD.OCX=No
+C:\WINDOWS\system32\FLXGDES.DLL=No
+C:\WINDOWS\system32\MSCOMCT2.OCX=No
+C:\WINDOWS\system32\MSCC2ES.DLL=No
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=No
+C:\WINDOWS\system32\MSCMCES.DLL=No
+C:\WINDOWS\system32\MSMASK32.OCX=No
+C:\WINDOWS\system32\MSMSKES.DLL=No
+C:\WINDOWS\system32\todg7.ocx=Yes
+C:\WINDOWS\system32\todgub7.dll=Yes
+C:\Archivos de programa\Infragistics\UltraSuite30\IGResizer40.ocx=Yes
+C:\Archivos de programa\Infragistics\UltraSuite30\PVCurr.ocx=Yes
+C:\WINDOWS\system32\mfc42.dll=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatUtil.dll=Yes
+C:\WINDOWS\system32\MSEXCL35.DLL=No
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=Yes
+C:\WINDOWS\system32\actskin4.ocx=Yes
+C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.2600.5512_x-ww_dfb54e0c\GdiPlus.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxddrt.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\chartui.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\CRAnalyzer.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\p2ixbse.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dictionary.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\filedialog.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommoncontrols.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crlov.dll=Yes
+
+[Package|controles|Configure Registry Files]
+Applicable=No
+
+[Package|controles|Configure Remote Servers]
+Applicable=No
+
+[Package|controles|Install Locations]
+D:\Desarrollo\Sistema Altima\Codigo267\StrStorage.dll=$(AppPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=$(WinSysPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=$(WinSysPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=$(WinSysPath)
+C:\WINDOWS\system32\vbSendMail.dll=$(WinSysPath)
+C:\WINDOWS\system32\tdbg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\tdbgpp7.dll=$(WinSysPath)
+C:\WINDOWS\system32\todg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\todgub7.dll=$(WinSysPath)
+C:\Archivos de programa\Infragistics\UltraSuite30\IGResizer40.ocx=$(WinSysPath)
+C:\Archivos de programa\Infragistics\UltraSuite30\PVCurr.ocx=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatUtil.dll=$(WinSysPath)
+Y:\Sistemas\Instalador Sistema Altima\librerias\dynapdf.dll=$(WinSysPath)
+D:\Desarrollo\Sistema Altima\Codigo\actskin4.ocx=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=$(AppPath)
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=$(AppPath)
+C:\WINDOWS\system32\actskin4.ocx=$(WinSysPath)
+C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.2600.5512_x-ww_dfb54e0c\GdiPlus.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxddrt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\chartui.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\CRAnalyzer.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\p2ixbse.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dictionary.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\filedialog.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommoncontrols.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crlov.dll=$(CommonFiles)\Business Objects\3.0\bin
+
+[Package|controles|Configure Shared Files]
+Applicable=Yes
+D:\Desarrollo\Sistema Altima\Codigo267\StrStorage.dll=No
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=No
+
+[Package|controles|Distribution]
+Type=single
+Size=
+Title=Uniformes Altima
+
+[Package|controles|IconGroups]
+Group0=Controles
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|controles|Package]
+PackageFolder=\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima
+ProjectFolder=D:\Desarrollo\Sistema Altima\Codigo 272
+ServerSideCab=
+File1=\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima\setup.exe
+File2=\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima\Setup.Lst
+File3=\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\Documents and Settings\Desarrollador\Escritorio\SETUP
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Configure DAO ISAMs]
+Applicable=Yes
+Jet 2.x=Yes
+Xbase=No
+Excel=No
+Exchange=No
+Text=No
+Lotus=No
+Paradox=No
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Configure DAO ODBC]
+JetWorkspace=Yes
+ODBCDirect=Yes
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Files Found]
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Files Released]
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Missing Dependency Information]
+C:\WINDOWS\system32\cPopMenu6.ocx=
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=
+C:\WINDOWS\system32\MSSTDFMT.DLL=
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=
+D:\Desarrollo\Sistema Altima\Archivos adicionales instalador\MSINET.OCX=
+D:\Generador TTXs\COMDLG32.OCX=
+C:\WINDOWS\system32\vbSendMail.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=
+C:\WINDOWS\system32\msxml6.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=
+C:\Archivos de programa\Archivos comunes\System\ado\msado27.tlb=
+C:\WINDOWS\system32\actskin4.ocx=
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=
+C:\WINDOWS\system32\odbccp32.dll=
+C:\WINDOWS\system32\setupapi.dll=
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\MSRDO20.DLL=
+C:\WINDOWS\system32\mscomctl.ocx=
+C:\WINDOWS\system32\mscomct2.ocx=
+C:\WINDOWS\system32\MSFLXGRD.OCX=
+C:\WINDOWS\system32\comdlg32.ocx=
+C:\WINDOWS\system32\scrrun.dll=
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Files Added]
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Files Removed]
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\VB6ES.DLL=Yes
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=Yes
+C:\WINDOWS\system32\msjet35.dll=Yes
+C:\WINDOWS\system32\msjter35.dll=Yes
+C:\WINDOWS\system32\msjint35.dll=Yes
+C:\WINDOWS\system32\vbajet32.dll=Yes
+C:\WINDOWS\system32\expsrv.dll=Yes
+C:\WINDOWS\system32\msrd2x35.dll=Yes
+C:\WINDOWS\system32\MSREPL35.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=Yes
+C:\WINDOWS\system32\VB5DB.DLL=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=Yes
+C:\WINDOWS\system32\MSDBRPTR.DLL=Yes
+C:\WINDOWS\system32\DBRPRES.DLL=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\ADODCES.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\DATGDES.DLL=Yes
+C:\WINDOWS\system32\TABCTL32.OCX=Yes
+C:\WINDOWS\system32\TABCTES.DLL=Yes
+C:\WINDOWS\system32\MSFLXGRD.OCX=Yes
+C:\WINDOWS\system32\FLXGDES.DLL=Yes
+C:\WINDOWS\system32\mscomct2.ocx=Yes
+C:\WINDOWS\system32\MSCC2ES.DLL=Yes
+C:\WINDOWS\system32\cPopMenu6.ocx=Yes
+C:\WINDOWS\system32\mscomctl.ocx=Yes
+C:\WINDOWS\system32\MSCMCES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\WINDOWS\system32\MSRDO20.DLL=Yes
+C:\WINDOWS\system32\RDOCURS.DLL=Yes
+C:\WINDOWS\system32\RDO20ES.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=Yes
+C:\WINDOWS\system32\setupapi.dll=Yes
+C:\WINDOWS\system32\odbccp32.dll=Yes
+C:\WINDOWS\system32\STDFTES.DLL=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\WINDOWS\system32\actskin4.ocx=Yes
+C:\Archivos de programa\Archivos comunes\System\ado\msado27.tlb=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxdrt.dll=Yes
+C:\WINDOWS\system32\cslibu-2-0-0.dll=Yes
+C:\WINDOWS\system32\msvcr71.dll=Yes
+C:\WINDOWS\system32\mfc71u.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtowords_en.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ufmanager.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2l2000.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lcom.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ldts.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lexch.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lfinra.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u252000.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25dts.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25samp1.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\Implode.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crqe.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_ado.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dao.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_odbc.dll=Yes
+C:\WINDOWS\system32\cxlibw-2-6.dll=Yes
+C:\WINDOWS\system32\libOCASecurityw-1-6.dll=Yes
+C:\WINDOWS\system32\ebus-3-3-2-4.dll=Yes
+C:\WINDOWS\system32\libOCAHelperw-2-13.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\querybuilder.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sscsdk80.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_rtf.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ExportModeller.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtslv.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_wordw.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_xls.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_pdf.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fcr.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fsepv.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ftext.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fxml.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ddisk.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dpost.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dapp.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\keycode.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdeploy.reg=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxserialize.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxmlserialize.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommlayer.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\prompt.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ParameterDesigner.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\xerces-c_2_1_0.dll=Yes
+C:\WINDOWS\system32\atl71.dll=Yes
+C:\WINDOWS\system32\etc-1-0-12-3.dll=Yes
+C:\WINDOWS\system32\msvcp71.dll=Yes
+C:\WINDOWS\system32\fssl-1-2-1-1.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\crystalreportviewers11\ActiveXControls\crviewer.dll=Yes
+C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.2600.5512_x-ww_dfb54e0c\GdiPlus.dll=Yes
+C:\WINDOWS\system32\usp10.dll=Yes
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=Yes
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=Yes
+C:\WINDOWS\system32\msxml6.dll=Yes
+C:\WINDOWS\system32\scrrun.dll=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=Yes
+C:\WINDOWS\system32\scrrnes.dll=Yes
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=Yes
+C:\WINDOWS\system32\vbSendMail.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxddrt.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\chartui.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\CRAnalyzer.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\p2ixbse.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dictionary.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\filedialog.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommoncontrols.dll=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crlov.dll=Yes
+C:\WINDOWS\system32\tdbg7.ocx=Yes
+C:\WINDOWS\system32\tdbgpp7.dll=Yes
+D:\Generador TTXs\COMDLG32.OCX=Yes
+C:\WINDOWS\system32\MSMASK32.OCX=Yes
+C:\WINDOWS\system32\MSMSKES.DLL=Yes
+C:\WINDOWS\system32\todg7.ocx=Yes
+C:\WINDOWS\system32\todgub7.dll=Yes
+C:\Archivos de programa\Infragistics\UltraSuite30\IGResizer40.ocx=Yes
+C:\Archivos de programa\Infragistics\UltraSuite30\PVCurr.ocx=Yes
+C:\WINDOWS\system32\mfc42.dll=Yes
+D:\Desarrollo\Sistema Altima\Archivos adicionales instalador\MSINET.OCX=Yes
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Configure Registry Files]
+Applicable=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdeploy.reg=Both
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Configure Remote Servers]
+Applicable=No
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Install Locations]
+C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Uniformes Altima.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\oleaut32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\olepro32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\asycfilt.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB6ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado20.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Microsoft Shared\DAO\DAO350.DLL=$(MSDAOPath)
+C:\WINDOWS\system32\msjet35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjter35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msjint35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\vbajet32.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\expsrv.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\msrd2x35.dll=$(WinSysPathSysFile)
+C:\WINDOWS\system32\MSREPL35.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT40.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\VB5DB.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Designer\MSDERUN.DLL=$(CommonFiles)\designer
+C:\WINDOWS\system32\MSDBRPTR.DLL=$(WinSysPath)
+C:\WINDOWS\system32\DBRPRES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\Office\MSACC9.OLB=$(WinSysPath)
+C:\WINDOWS\system32\SmartMenuXP.dll=$(WinSysPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\WINDOWS\system32\ADODCES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\DATGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\comdlg32.ocx=$(WinSysPath)
+C:\WINDOWS\system32\CMDLGES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\TABCTL32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\TABCTES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSFLXGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\FLXGDES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\mscomct2.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCC2ES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\cPopMenu6.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\MSCMCES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\WINDOWS\system32\MSRDO20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDOCURS.DLL=$(WinSysPath)
+C:\WINDOWS\system32\RDO20ES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=$(AppPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=$(AppPath)
+C:\WINDOWS\system32\setupapi.dll=$(WinSysPath)
+C:\WINDOWS\system32\odbccp32.dll=$(WinSysPath)
+C:\WINDOWS\system32\STDFTES.DLL=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\MSACC.OLB=$(WinSysPath)
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+C:\WINDOWS\system32\actskin4.ocx=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\System\ado\msado27.tlb=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxdrt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\WINDOWS\system32\cslibu-2-0-0.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcr71.dll=$(WinSysPath)
+C:\WINDOWS\system32\mfc71u.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtowords_en.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ufmanager.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2l2000.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lcom.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ldts.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lexch.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2lfinra.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u252000.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25dts.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u25samp1.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\Implode.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crqe.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_ado.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dao.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_odbc.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\WINDOWS\system32\cxlibw-2-6.dll=$(WinSysPath)
+C:\WINDOWS\system32\libOCASecurityw-1-6.dll=$(WinSysPath)
+C:\WINDOWS\system32\ebus-3-3-2-4.dll=$(WinSysPath)
+C:\WINDOWS\system32\libOCAHelperw-2-13.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\querybuilder.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sscsdk80.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_rtf.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ExportModeller.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crtslv.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_wordw.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_xls.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crxf_pdf.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fcr.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fsepv.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ftext.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2fxml.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2ddisk.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dpost.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\u2dapp.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\keycode.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdeploy.reg=$(AppPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxserialize.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\saxmlserialize.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommlayer.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\prompt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\ParameterDesigner.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\xerces-c_2_1_0.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\WINDOWS\system32\atl71.dll=$(WinSysPath)
+C:\WINDOWS\system32\etc-1-0-12-3.dll=$(WinSysPath)
+C:\WINDOWS\system32\msvcp71.dll=$(WinSysPath)
+C:\WINDOWS\system32\fssl-1-2-1-1.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\crystalreportviewers11\ActiveXControls\crviewer.dll=$(CommonFiles)\Business Objects\3.0\crystalreportviewers11\ActiveXControls
+C:\WINDOWS\WinSxS\x86_Microsoft.Windows.GdiPlus_6595b64144ccf1df_1.0.2600.5512_x-ww_dfb54e0c\GdiPlus.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\WINDOWS\system32\usp10.dll=$(WinSysPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatCert.dll=$(WinSysPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat RSA ActiveX\ChilkatRsa.dll=$(WinSysPath)
+C:\WINDOWS\system32\msxml6.dll=$(WinSysPath)
+C:\WINDOWS\system32\scrrun.dll=$(WinSysPath)
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MSVCRT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\scrrnes.dll=$(WinSysPath)
+C:\Archivos de programa\Chilkat Software Inc\Chilkat XML ActiveX\ChilkatXml.dll=$(WinSysPath)
+C:\WINDOWS\system32\vbSendMail.dll=$(WinSysPath)
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\craxddrt.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\chartui.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\CRAnalyzer.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\p2ixbse.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdb_dictionary.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\filedialog.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\sacommoncontrols.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crlov.dll=$(CommonFiles)\Business Objects\3.0\bin
+C:\WINDOWS\system32\tdbg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\tdbgpp7.dll=$(WinSysPath)
+D:\Generador TTXs\COMDLG32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMSKES.DLL=$(WinSysPath)
+C:\WINDOWS\system32\todg7.ocx=$(WinSysPath)
+C:\WINDOWS\system32\todgub7.dll=$(WinSysPath)
+C:\Archivos de programa\Infragistics\UltraSuite30\IGResizer40.ocx=$(WinSysPath)
+C:\Archivos de programa\Infragistics\UltraSuite30\PVCurr.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mfc42.dll=$(WinSysPathSysFile)
+D:\Desarrollo\Sistema Altima\Archivos adicionales instalador\MSINET.OCX=$(WinSysPath)
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Configure Shared Files]
+Applicable=Yes
+C:\Documents and Settings\PABLO\Escritorio\Sistema Uniformes Altima\Uniformes Altima.exe=Yes
+C:\Archivos de programa\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\Uniformes Altima.exe=Yes
+D:\Desarrollo\Sistema Altima\Codigo 272\StrStorage.dll=Yes
+C:\Archivos de programa\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\Archivos de programa\Archivos comunes\Business Objects\3.0\bin\crdeploy.reg=Yes
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Distribution]
+Type=single
+Size=
+Title=Instalando Uniformes Altima S.A. de C.V
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|IconGroups]
+Group0=Uniformes Altima S.A. de C.V
+PrivateGroup0=0
+Parent0=$(Programs)
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Uniformes Altima S.A. de C.V]
+Icon1="Uniformes Altima.exe"
+Title1=Uniformes Altima S.A. de C.V
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Instalación de Uniformes Altima S.A. de C.V|Package]
+PackageFolder=C:\Documents and Settings\Desarrollador\Escritorio\SETUP
+ProjectFolder=D:\Desarrollo\Sistema Altima\Codigo 272
+ServerSideCab=
+File1=C:\Documents and Settings\Desarrollador\Escritorio\SETUP\setup.exe
+File2=C:\Documents and Settings\Desarrollador\Escritorio\SETUP\Setup.Lst
+File3=C:\Documents and Settings\Desarrollador\Escritorio\SETUP\Uniformes Altima.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

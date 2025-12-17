@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Comprobante xmlns="http://www.sat.gob.mx/cfd/2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/2 http://www.sat.gob.mx/sitio_internet/cfd/2/cfdv2.xsd" version="2.0" folio="31" fecha="2010-12-01T18:10:41" noAprobacion="999999999" anoAprobacion="2010" formaDePago="UNA SOLA EXHIBICION" condicionesDePago="100% Pago a la entrega" subTotal="5050.00" descuento="0.00" total="5858.00" tipoDeComprobante="ingreso" noCertificado="10001200000000022517" certificado="MIIDhDCCAmygAwIBAgIUMTAwMDEyMDAwMDAwMDAwMjI1MTcwDQYJKoZIhvcNAQEFBQAwgcMxGTAXBgNVBAcTEENpdWRhZCBkZSBNZXhpY28xFTATBgNVBAgTDE1leGljbywgRC5GLjELMAkGA1UEBhMCTVgxGjAYBgNVBAMTEUFDIGRlIFBydWViYXMgU0FUMTYwNAYDVQQLFC1BZG1pbmlzdHJhY2nzbiBkZSBTZWd1cmlkYWQgZGUgbGEgSW5mb3JtYWNp824xLjAsBgNVBAoUJVNlcnZpY2lvIGRlIEFkbWluaXN0cmFjafNuIFRyaWJ1dGFyaWEwHhcNMDgwODIxMTUyMjA4WhcNMTAwODIxMTUyMjA4WjCBmDElMCMGA1UELRMcQUFBMDEwMTAxQUFBIC8gQUFBQTAxMDEwMUFBQTEeMBwGA1UEBRMVIC8gQUFBQTAxMDEwMUhERlJYWDAxMRIwEAYDVQQKEwlNYXRyaXogU0ExEzARBgNVBAsTClVuaWRhZCAxMCAxEjAQBgNVBAMTCU1hdHJpeiBTQTESMBAGA1UEKRMJTWF0cml6IFNBMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDpmiW1q9gyzCFtMcbaFDJexk2IpLoTdNXg4ToGRZ/f+hIjmj3N6ODWX1ARNFGYocEHf113GpW5Oe/mj6UqhBpiH4JRTNR4Udb8myJTArIlODynVHuIUuyhKo7gbMbDdXjilTAYY2XWQuQ7aDtWwntUmNg4vAC/F3OtRz3+y9wM5QIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQUFAAOCAQEAafyD4gMsOvq7E3raPntmQlJTxpWwNySqskE7fe23HVL9UKFCUlWWx/W8gluxIX9S19y17iWnGbtmbNddHxG5PznPsy/a8PlwNHjDW0FOpia2LsvDrNcdPiJhzL/1OVagkenffFf8bLEetF3ktxZ7ifcH1yxVxpZ7PS/pe8YIOpWRuMmTV4ypGdsw9TW3HVP5IJ/canuQGPTb3LQ8ojihW2dHnC6ojaWW4GHFSZAPhQJ/DaH/UgFjaQke/RBtoAketfROdG+1qYeA1q/is04O4AXNmMByGp7ZnvGNrO9LDBvs3eKN4ZYcQyjxFEbr1X/xUqHCRF1VEkkC5jJQ1ktC4g==" sello="UuUD1Jju054xto02CQmy+O+mObZ42od2PYtTHixXQ/zS2fRMQy35+jkAnommLn24jjvoHV0az6aliVPn4UWs+Q+t9H1D6TV8pwVkObYobyxCB6P0tQvOQ0KiI5Lvr9XNYXNh8prBAwMEyJ6nqLycAc3kp7LmXob9INnQlpVh5yM=">
+	<Emisor rfc="UAL000328F17" nombre="Uniformes Altima, S.A. de C.V.">
+		<DomicilioFiscal calle="Av. 1o. de Mayo" noExterior="126" colonia="San Pedro de Los Pinos" localidad="México" municipio="Benito Juarez" estado="Distrito Federal" pais="México" codigoPostal="18300"/>
+		</Emisor>
+	<Receptor rfc="UAL1903200089" nombre="Uniformes Altima Queretaro">
+		<Domicilio calle="Mar de Alaska" noExterior="30" noInterior="." colonia="Las Hadas" localidad="Santiago de Querétaro" municipio="Querétaro" estado="Querétaro" pais="México" codigoPostal="76160"/>
+	</Receptor>
+	<Conceptos>
+		<Concepto cantidad="1.00" descripcion="Abrigo 3/4" valorUnitario="1100.00" importe="1100.00"/>
+	<Concepto cantidad="10.00" descripcion="Blusa" valorUnitario="320.00" importe="3200.00"/>
+	<Concepto cantidad="2.00" descripcion="Falda" valorUnitario="325.00" importe="650.00"/>
+	<Concepto cantidad="1.00" descripcion="Transportacion" valorUnitario="100.00" importe="100.00"/>
+	</Conceptos>
+	<Impuestos totalImpuestosTrasladados="808.00">
+		<Traslados>
+			<Traslado impuesto="IVA" tasa="16.00" importe="176.00"/>
+		<Traslado impuesto="IVA" tasa="16.00" importe="512.00"/>
+		<Traslado impuesto="IVA" tasa="16.00" importe="104.00"/>
+		<Traslado impuesto="IVA" tasa="16.00" importe="16.00"/>
+		</Traslados>
+	</Impuestos>
+</Comprobante>

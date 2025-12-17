@@ -1,0 +1,21 @@
+# Ejecutables y binarios
+*.exe
+*.dll
+*.ocx
+*.tlb
+
+# Temporales
+*.log
+*.tmp
+*.bak
+*.~*
+
+# Carpetas generadas
+bin/
+obj/
+Debug/
+Release/
+
+# Configuración sensible
+*.ini
+*.config

@@ -1,0 +1,5 @@
+Se ha generado el archivo .cab para su aplicación como '\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima\Uniformes Altima.CAB'.
+
+También hay un archivo de proceso por lotes en el directorio de soporte (\\192.168.0.239\Publica\Sistemas\Sistema Altima\Uniformes Altima\Support\Uniformes Altima.BAT) que le permitirá volver a crear el archivo .cab en caso de que modifique alguno de los archivos.
+
+Ha incluido mdac_typ.exe en el paquete de instalación. Si va a instalar este paquete en un sistema Windows 95/98, requerirá DCOM98 para instalarse correctamente.
